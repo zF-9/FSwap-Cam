@@ -1,0 +1,25 @@
+### create virtual environment for dependencies ###
+python -m venv .venv 
+
+### Download face swapper model ###
+https://huggingface.co/hacksider/deep-live-cam/resolve/main/inswapper_128.onnx
+https://github.com/TencentARC/GFPGAN/releases/download/v1.3.4/GFPGANv1.4.pth
+
+Download and put inside '/models' folder 
+
+### install modules ###
+download and install microsoft build tools C++ 2022 : https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+OR
+
+powershell : winget install --id=Microsoft.VisualStudio.2022.BuildTools -e
+
+pip install -r ./requirement.txt
+
+### install ffmpeg ### 
+linux/Ubuntu : sudo apt update && sudo apt install ffmpeg
+Windows : *powershell* iex (irm ffmpeg.tc.ht) // install full codec
+
+
+
+
